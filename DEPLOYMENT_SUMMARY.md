@@ -2,7 +2,7 @@
 
 ## ✅ What Was Done
 
-Your project has been reorganized and prepared for deployment with **minimum code changes**. Here's what was set up:
+Your project has been reorganized and prepared for deployment with **minimum code changes**. Here's whatss was set up:
 
 ### 📁 Project Structure
 
@@ -69,7 +69,7 @@ Hackathon 5/
 - `DEPLOYMENT_CHECKLIST.md` - Quick deployment checklist
 - `LOCAL_DEVELOPMENT.md` - Local development setup guide
 - `README.md` - Updated project overview
-- `quick-start.sh` - Automated local setup script
+- `quick-start.sh` - Automated local setup scripts
 
 ---
 
